@@ -1,7 +1,7 @@
 # Troubleshooting and FAQ
 
 Answers to the questions that come up most. This page describes SigilSmith
-1.0.1. The keys and panel names are the terminal app's (`sigilsmith --tui`),
+1.0.2. The keys and panel names are the terminal app's (`sigilsmith --tui`),
 where **Esc** opens the menu. The desktop app has the same settings under
 **Settings**; where its names differ, they are given too. If your problem
 isn't here, see [Report a bug](#report-a-bug).
@@ -322,7 +322,7 @@ one:
 - **Run it without FUSE.** Add `--appimage-extract-and-run`:
 
   ```bash
-  ./sigilsmith-1.0.1-x86_64.AppImage --appimage-extract-and-run
+  ./sigilsmith-1.0.2-x86_64.AppImage --appimage-extract-and-run
   ```
 
   Setting `APPIMAGE_EXTRACT_AND_RUN=1` does the same. It unpacks the app to a

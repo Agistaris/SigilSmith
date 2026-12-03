@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2
+
+Released: 1 December 2026.
+
+- Fix: a mod whose files sit in a top-level `Public` folder now goes into the game's `Data/Public`, where its page says it belongs (for example Astarion Unnatural Smile Animation Replacer). SigilSmith used to put it in `Data/Generated/Public`, where the game doesn't look for it. Mods that ship their own `Generated` folder are unchanged. If you added such a mod before 1.0.2, remove it and add it again so it moves.
+
 ## 1.0.1
 
 Released: 10 November 2026.

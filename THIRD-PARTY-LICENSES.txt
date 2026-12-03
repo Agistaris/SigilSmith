@@ -338,7 +338,7 @@ Components:
       Copyright (c) 2020 Yevhenii Reizner
   fontique 0.11.1  [Apache-2.0 OR MIT]
       Copyright 2024 the Parley Authors
-  form_urlencoded 1.2.2  [MIT OR Apache-2.0]
+  form_urlencoded 1.2.3  [MIT OR Apache-2.0]
       Copyright (c) 2013-2016 The rust-url developers
   futures 0.3.34  [MIT OR Apache-2.0]
       Copyright (c) 2016 Alex Crichton
@@ -930,7 +930,7 @@ Components:
       In src/chunked:
         Copyright (c) 2015 The tiny-http Contributors
         Copyright (c) 2015 The rust-chunked-transfer Contributors
-  url 2.5.8  [MIT OR Apache-2.0]
+  url 2.5.9  [MIT OR Apache-2.0]
       Copyright (c) 2013-2025 The rust-url developers
   usvg 0.48.1  [Apache-2.0 OR MIT]
       Copyright 2017 the Resvg Authors
@@ -2841,7 +2841,7 @@ C and assembly code compiled into the program
   - skia-bindings 0.153.3: compiles its own C or assembly code into the
     program. Listed under MIT License.
   - UnRAR 7.3.2 (RarLab; Alexander Roshal): a C library that the crate
-    sigilsmith-unrar 1.0.1 carries and compiles into the program. Listed under
+    sigilsmith-unrar 1.0.2 carries and compiles into the program. Listed under
     LicenseRef-UnRAR.
   - Vulkan Memory Allocator (inside Skia): C++ code that the crate
     skia-bindings 0.153.3 downloads as a prebuilt static library and links
