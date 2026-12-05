@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.3
+
+Released: 4 December 2026.
+
+- New (desktop app): a **Select** button beside Add starts ticking mods without Ctrl, for the Steam Deck's on-screen keyboard and for touch screens. Click or tap mods to tick them; the bar shows **Select all** (**Select none** once every mod the list shows is ticked) and **Done** (or Esc). Ctrl+A ticks all, and the tick box at the top of the column ticks all or none. In the Steam Deck layout, Select sits between Add and More, and More has Select all for the controller. The tick column fades in and out (it slides on the Deck), and stays still with Motion off.
+- Select all ticks only the mods the list shows, and a filter or search that hides a ticked mod unticks it, so Move to, On / Off and Remove never act on mods you can't see.
+- Fix (desktop app): cancelling Remove for ticked mods left them looking ticked while the bar said none were selected; they now stay ticked.
+- Fix (desktop app): one ticked mod reads "1 mod selected", not "1 mods selected".
+- Fix: a wrong password for a 7z archive packed with PPMd was, rarely (about one wrong password in 400), taken as right, and the mod installed as broken files. SigilSmith now notices the short read and asks for the password again in the desktop and terminal apps; a damaged archive is reported as damaged.
+
 ## 1.0.2
 
 Released: 1 December 2026.
@@ -393,14 +403,14 @@ Released: 7 November 2026.
 
 - Major UI refresh with refined header/footer, full-width striping, and cohesive panel layout.
 - Overrides workflow polish: dedicated Override Actions panel, debounced swap overlay, clearer legends.
-- AI Smart Ranking preview with scrollable diff view, dates, conflict stats, and warnings.
+- Smart Ranking preview with scrollable diff view, dates, conflict stats, and warnings.
 - Metadata accuracy: Created dates now read from meta.lsx/info.json (incl. Zstd paks) with background refresh.
 - Native mod sync improvements + self-heal for missing pak files before deploy.
 - Import pipeline updates (zip/7z detection + loose metadata persistence).
 
 ## 0.3.3
 
-- Adds AI Smart Ranking preview (pak + loose scan) with apply/cancel.
+- Adds Smart Ranking preview (pak + loose scan) with apply/cancel.
 - Adds a release notes helper script for release-only publishing.
 
 ## 0.3.2
